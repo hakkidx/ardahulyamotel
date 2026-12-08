@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deep Restaurant — Bahçe Sahili Deniz Manzaralı Restaurant, Erdek</title>
+<meta name="description" content="Deep Restaurant, Erdek Halitpaşa Sahil Bandı'nda bahçe sahili, deniz manzaralı cafe ve balık restaurantı. Kahvaltı, meze, balık ve et. Rezervasyon: 0531 749 00 02">
+<link rel="icon" href="img/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-wrap">
+    <a href="index.html" class="logo" aria-label="Arda Hülya Motel ana sayfa">
+      <img src="img/logo.png" alt="Arda Hülya Motel logosu" loading="eager">
+      <span>Arda Hülya Motel</span>
+    </a>
+    <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-list" role="navigation">
+      <li><a href="hakkinda.html">Hakkımızda</a></li>
+      <li><a href="odalar.html">Odalar</a></li>
+      <li><a href="deep-restaurant.html" aria-current="page">Deep Restaurant</a></li>
+      <li><a href="galeri.html">Galeri</a></li>
+      <li><a href="konum-iletisim.html">İletişim</a></li>
+    </ul>
+    <div class="header-actions">
+      <a href="https://wa.me/905317490002" target="_blank" rel="noopener" class="btn btn-primary" aria-label="Restaurant WhatsApp">Rezervasyon</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="hero-media" src="img/anasayfa_deep-1.jpg" alt="Deep Restaurant deniz manzaralı" fetchpriority="high">
+  <div class="container hero-content">
+    <p class="hero-eyebrow">Erdek · Halitpaşa Sahil Bandı</p>
+    <h1>Deep Restaurant</h1>
+    <p>Bahçe sahili, deniz manzaralı cafe ve restaurant. Gündüz kahvaltı ve hafif yemekler, akşamları balık, meze ve et lezzetleriyle ağırlıyoruz.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/905317490002" target="_blank" rel="noopener" class="btn btn-primary">Masa rezervasyonu</a>
+      <a href="#menu" class="btn btn-ghost">Menüye geç</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">Menü kategorileri</p>
+      <h2>Sunulan lezzetler</h2>
+      <p>Gündüz cafe olarak, akşam balık restaurantı olarak hizmet veren Deep Restaurant'ın sundukları.</p>
+      <p style="font-size:0.9rem; color:var(--text-secondary); margin-top:8px;">Güncel menü ve fiyat bilgisi için iletişime geçebilirsiniz.</p>
+    </div>
+    <ul class="menu-tabs">
+      <li><button data-category="all" aria-selected="true">Hepsi</button></li>
+      <li><button data-category="kahvalti">Kahvaltı &amp; Cafe</button></li>
+      <li><button data-category="arasicaklar">Ara Sıcaklar</button></li>
+      <li><button data-category="balik">Balık &amp; Et</button></li>
+      <li><button data-category="mezeler">Mezeler</button></li>
+    </ul>
+    <div class="menu-grid" id="menu-grid">
+      <div class="menu-card" data-category="kahvalti">
+        <h4>Serpme kahvaltı</h4>
+        <p>Deniz manzaralı bahçede sıcak ve soğuk lezzetlerle güne başlayın.</p>
+      </div>
+      <div class="menu-card" data-category="kahvalti">
+        <h4>Türk kahvaltısı</h4>
+        <p>Peynir, zeytin, yumurta, bal ve kaymakla geleneksel kahvaltı sunulur.</p>
+      </div>
+      <div class="menu-card" data-category="arasicaklar">
+        <h4>Midye tava</h4>
+        <p>Taze midyeler, un ve baharatlarla kızartılmış, sarımsaklı sosla servis edilir.</p>
+      </div>
+      <div class="menu-card" data-category="arasicaklar">
+        <h4>Kalamar tava</h4>
+        <p>Taze kalamar dilimleri, özel turşu ve limonla servis edilir.</p>
+      </div>
+      <div class="menu-card" data-category="balik">
+        <h4>Izgara levrek</h4>
+        <p>Taze deniz levreği, izgarada pişirilmiş, ezme ve piyazla servis edilir.</p>
+      </div>
+      <div class="menu-card" data-category="balik">
+        <h4>Izgara çipura</h4>
+        <p>Taze çipura, deniz manzaralı bahçede izgarada pişirilir.</p>
+      </div>
+      <div class="menu-card" data-category="mezeler">
+        <h4>Haydari</h4>
+        <p>Yoğurt, zeytin yağı, sarımsak ve dereotuyla hazırlanmış klasik meze.</p>
+      </div>
+      <div class="menu-card" data-category="mezeler">
+        <h4>Acılı ezme</h4>
+        <p>Domates, biber, soğan ve nar ekşisiyle hazırlanmış acılı ezme.</p>
+      </div>
+      <div class="menu-card" data-category="balik">
+        <h4>Midye dolması</h4>
+        <p>İç pilav ve baharatlarla hazırlanmış taze midye dolma.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--canvas);">
+  <div class="container">
+    <div class="section-head text-center" style="max-width:none;">
+      <p class="kicker">Galeri önizleme</p>
+      <h2>Restaurant içi ve dış mekan</h2>
+      <p>Bahçe sahili ortamımızın görsellerine galeri sayfamızdan ulaşabilirsiniz.</p>
+    </div>
+    <div class="gallery-grid" style="max-width:900px; margin:0 auto;">
+      <div class="gallery-item"><img src="img/anasayfa_deep-3.jpg" alt="Deep Restaurant restoran" loading="lazy"></div>
+      <div class="gallery-item"><img src="img/anasayfa_deep-4.jpg" alt="Mezeler" loading="lazy"></div>
+      <div class="gallery-item"><img src="img/anasayfa_deep-5.jpg" alt="Restoran" loading="lazy"></div>
+      <div class="gallery-item"><img src="img/anasayfa_deep-6.jpg" alt="Ara sıcaklar" loading="lazy"></div>
+      <div class="gallery-item"><img src="img/anasayfa_deep-7.jpg" alt="Mezeler" loading="lazy"></div>
+      <div class="gallery-item"><img src="img/anasayfa_deep-8.jpg" alt="Balık ve et" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section text-center">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">Rezervasyon</p>
+      <h2>Masa ayırın</h2>
+      <p>Deep Restaurant'da masa rezervasyonu için restaurant telefonundan veya WhatsApp'tan bize ulaşın.</p>
+    </div>
+    <div class="hero-actions" style="justify-content:center;">
+      <a href="https://wa.me/905317490002" target="_blank" rel="noopener" class="btn btn-primary">Rezervasyon / WhatsApp</a>
+      <a href="tel:+905317490002" class="btn btn-ghost">0531 749 00 02</a>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" aria-label="Görsel büyütme" role="dialog" aria-modal="true">
+  <button class="close" aria-label="Kapat">×</button>
+  <img src="" alt="Büyütülmüş görsel">
+  <p class="cap"></p>
+</div>
+
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <h3>Arda Hülya Motel &amp; Deep Restaurant</h3>
+      <p>Erdek Halitpaşa Sahil Bandı'nda denize sıfır konumumuzda hizmet veriyoruz.</p>
+    </div>
+    <div class="footer-contact">
+      <div><strong>Adres</strong><span>Halitpaşa, Sahil Bandı No:42, Erdek / Balıkesir</span></div>
+      <div><strong>Motel</strong><span><a href="tel:+905322549788">0532 254 97 88</a> · <a href="mailto:info@ardahulyamotel.com">info@ardahulyamotel.com</a></span></div>
+      <div><strong>Restaurant</strong><span><a href="tel:+905317490002">0531 749 00 02</a> · <a href="mailto:deep@ardahulyamotel.com">deep@ardahulyamotel.com</a></span></div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    © 2026 Arda Hülya Motel &amp; Deep Restaurant. Tüm hakları saklıdır.
+  </div>
+</footer>
+
+<a href="https://wa.me/905317490002" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp'ta mesaj gönder">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12c0-4.9-3.95-8.95-8.95-8.95Q4.95 3.05 1 8c0 0 3 5 8 10.5 5 5.5 10.5 10.5 10.5 10.5q0 .35-.15.7.08-.15.1-.3.45-1.9 4.5-9.5c.45-2.5.5-4.8.5-7.25Z"/><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
